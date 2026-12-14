@@ -1,3 +1,5 @@
 # voting-app
 A simple distributed Voting application running across multiple Docker containers Using Azure Cloud.
-<img width="860" height="800" alt="image" src="https://github.com/user-attachments/assets/5e239a72-096d-44b5-985d-d21fcd177bb3" />
+
+# Architecture
+<img width="800" height="700" alt="image" src="https://github.com/user-attachments/assets/5e239a72-096d-44b5-985d-d21fcd177bb3" />
